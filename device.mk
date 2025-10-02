@@ -507,3 +507,7 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_BOOT_JARS += \
     WfdCommon
+
+# vintf debug binary
+PRODUCT_PACKAGES += \
+    vintf
